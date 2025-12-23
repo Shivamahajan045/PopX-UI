@@ -10,9 +10,11 @@ body {
   margin: auto;
   background: white;
   padding: 24px;
+  padding-bottom: 90px; 
   position: relative;
   box-sizing: border-box;
 }
+
 
 button {
   width: 100%;
@@ -35,8 +37,6 @@ input {
   margin: 8px 0 16px;
 }
 
-
-
 .bottom-nav {
   position: absolute;
   bottom: 0;
@@ -52,6 +52,7 @@ input {
   gap: 16px;
 }
 
+
 .nav-icon {
   background: none;
   border: none;
@@ -63,4 +64,26 @@ input {
 .nav-text {
   font-size: 14px;
   color: #666;
+}
+
+
+
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+p {
+  margin-top: 16px;
+  font-weight: 500;
+}
+
+
+.register-action {
+  position: sticky;
+  bottom: 70px;
+  background: white;
+  padding-top: 12px;
 }

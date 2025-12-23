@@ -35,9 +35,12 @@ const Register = () => {
       <br />
       <br />
 
-      <button className="primary" onClick={() => navigate("/account")}>
-        Create Account
-      </button>
+      <div className="register-action">
+        <button className="primary" onClick={() => navigate("/account")}>
+          Create Account
+        </button>
+      </div>
+
       <BottomNav />
     </MobileContainer>
   );
